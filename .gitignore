@@ -1,0 +1,17 @@
+# 本地教材与知识库数据（绝不入库）
+教材数据/
+books/
+work/
+kb/
+drafts/
+*.part
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db

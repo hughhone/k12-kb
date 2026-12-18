@@ -1,0 +1,29 @@
+{
+  "book": {
+    "id": "demo-math-5a",
+    "title": "示例数学 五年级上册（沪教版）",
+    "subject": "数学",
+    "publisher": "上海教育出版社",
+    "grade": "五年级",
+    "volume": "上册",
+    "school_system": "五四学制",
+    "pdf": "教材/数学/五年级上册/示例数学五上.pdf",
+    "printed_offset": 0
+  },
+  "units": [
+    {
+      "id": "沪教数学五上-第一单元",
+      "title": "第一单元 小数乘法",
+      "chapter": "第一单元",
+      "pdf_pages": [1, 2, 3],
+      "tags": ["小数", "乘法"]
+    },
+    {
+      "id": "沪教数学五上-第二单元",
+      "title": "第二单元 小数除法",
+      "chapter": "第二单元",
+      "pdf_pages": [4, 5],
+      "tags": ["小数", "除法"]
+    }
+  ]
+}
